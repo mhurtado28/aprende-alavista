@@ -30,6 +30,9 @@ export default function ElLibro({ libro }) {
             </ol>
           </div>
         </div>
+        {!libro.provisional && (
+          <p className="ritmo"><b>Sin agotarte:</b> un tema al día, en unos 15 a 20 minutos. Avanzas poco a poco y siempre sabes qué sigue.</p>
+        )}
         <a className="btn" href={`#/${libro.id}/muestra`}>Ver una muestra</a>
       </div>
 

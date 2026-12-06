@@ -1,5 +1,6 @@
 import { LIBROS } from '../data/libros/index.js'
 import Estante from './Estante.jsx'
+import Metodo from './Metodo.jsx'
 
 // Portada de la empresa: una cartilla de examen de la vista con el nombre y los libros.
 export default function Inicio() {
@@ -21,6 +22,8 @@ export default function Inicio() {
           <p className="home-lema">Ebooks en PDF que funcionan como un curso completo: cada tema con un dibujo, para entenderlo de un vistazo y practicarlo enseguida.</p>
         </div>
       </section>
+
+      <Metodo />
 
       <section className="biblioteca">
         <div className="wrap">
