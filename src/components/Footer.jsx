@@ -1,6 +1,6 @@
 import { Logo } from './Header.jsx'
 import { LIBROS } from '../data/libros/index.js'
-import { CONTACTO, MEDIOS_DE_PAGO } from '../data/contacto.js'
+import { CONTACTO, MEDIOS_DE_PAGO, whatsappPago } from '../data/contacto.js'
 import { IconoWhatsApp } from './WhatsApp.jsx'
 
 const IconoInstagram = () => (
@@ -46,9 +46,13 @@ export default function Footer() {
         <div>
           <h3>Medios de pago</h3>
           <ul className="footer-pagos">
-            {MEDIOS_DE_PAGO.map((m) => <li key={m}>{m}</li>)}
+            {MEDIOS_DE_PAGO.map((m) => (
+              <li key={m.nombre}>
+                <a href={whatsappPago(m)} {...externo} aria-label={`Pagar con ${m.nombre}: escríbenos por WhatsApp`}>{m.nombre}</a>
+              </li>
+            ))}
           </ul>
-          <p className="footer-nota">Tarjeta y PSE, por Hotmart. Nequi, Daviplata y Llave Bre-b, coordinándolo por WhatsApp.</p>
+          <p className="footer-nota">Toca cómo quieres pagar y te atendemos por WhatsApp.</p>
         </div>
 
         <p className="copy">© 2026 Aprende a la vista. Todos los derechos reservados.</p>

@@ -328,7 +328,10 @@ a{color:inherit}
 .footer-contacto span{display:flex;flex-direction:column;line-height:1.2}
 .footer-contacto small{font-weight:600;font-size:13px;overflow-wrap:anywhere}
 .footer-contacto span{min-width:0}
-.footer-pagos li::before{content:"✓ ";color:var(--amarillo);font-weight:800}
+.footer-pagos{display:flex;flex-wrap:wrap;gap:8px}
+.footer-pagos li{padding:0}
+.footer-pagos a{display:inline-block;border:2px solid #4a5263;border-radius:999px;padding:5px 13px 4px;font-size:14px;transition:border-color .12s,background .12s,color .12s}
+.footer-pagos a:hover{text-decoration:none;border-color:var(--amarillo);background:var(--amarillo);color:var(--tinta)}
 .footer-nota{font-size:13px;color:#8a91a0}
 @media (max-width:900px){.footer-in{grid-template-columns:1fr 1fr;gap:30px 24px}.footer-marca{grid-column:1/-1}}
 @media (max-width:420px){.footer-in{grid-template-columns:1fr}}
