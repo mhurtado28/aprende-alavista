@@ -310,18 +310,27 @@ a{color:inherit}
 
 /* ---------- pie ---------- */
 .footer{background:var(--tinta);color:#b8bfcc;padding:50px 0 34px;font-size:15px}
-.footer-in{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.footer-in{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
 .footer .logo{color:#fff}
 .footer .logo .lm-fondo{stroke:#3a4152;stroke-width:30}
 .footer p{margin-top:12px}
-.footer ul{list-style:none;padding:0;margin:0;columns:2}
+.footer-lema{color:var(--amarillo);font-weight:800}
+.footer h3{font-family:var(--display);font-weight:800;font-size:15px;color:#fff;text-transform:uppercase;letter-spacing:.08em;margin:6px 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
 .footer li{padding:3px 0}
 .footer li a{color:#fff;text-decoration:none;font-weight:700}
 .footer li a:hover{text-decoration:underline}
 .footer small{color:#8a91a0}
-.footer-wa{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--amarillo);font-weight:800;text-decoration:none}
-.footer-wa:hover{text-decoration:underline}
-.footer-wa svg{width:22px;height:22px;flex:none}
+.footer li small{white-space:nowrap}
+.footer-contacto li{padding:5px 0}
+.footer-contacto a{display:flex;align-items:center;gap:10px}
+.footer-contacto svg{width:24px;height:24px;flex:none;color:var(--amarillo)}
+.footer-contacto span{display:flex;flex-direction:column;line-height:1.2}
+.footer-contacto small{font-weight:600;font-size:13px}
+.footer-pagos li::before{content:"✓ ";color:var(--amarillo);font-weight:800}
+.footer-nota{font-size:13px;color:#8a91a0}
+@media (max-width:900px){.footer-in{grid-template-columns:1fr 1fr;gap:30px 24px}.footer-marca{grid-column:1/-1}}
+@media (max-width:420px){.footer-in{grid-template-columns:1fr}}
 
 /* ---------- botón flotante de WhatsApp (todas las páginas) ---------- */
 .wa-flotante{position:fixed;right:20px;bottom:72px;z-index:50;display:inline-flex;align-items:center;gap:10px;
@@ -344,7 +353,7 @@ a{color:inherit}
   .header-in{flex-direction:column;align-items:stretch;gap:6px;padding-top:12px;padding-bottom:10px}
   .materias{overflow-x:auto;scrollbar-width:none;margin:0 -24px;padding:0 24px}
   .materias::-webkit-scrollbar{display:none}
-  .ing-grid,.sec-head,.bib-head,.pv-grid,.offers,.spread,.tres,.footer-in,.ana-pgs{grid-template-columns:1fr}
+  .ing-grid,.sec-head,.bib-head,.pv-grid,.offers,.spread,.tres,.ana-pgs{grid-template-columns:1fr}
   .book-stage{order:-1;margin:0 0 20px}
   .book{width:210px}
   .sticker{width:92px;height:92px;right:-30px} .sticker b{font-size:24px}
