@@ -330,6 +330,32 @@ a{color:inherit}
   .pg{padding:46px 20px 30px}
   .dib-formula .fx{font-size:44px}
 }
+/* Logo animado al abrir la página: pop con rebote y un parpadeo, como el cierre de video.
+   Medidas pasadas del lienzo del video (iris de 84 px de radio) a este logo (iris de 162):
+   anclaje del parpadeo 44 unidades bajo el centro del iris y la ceja baja 31.
+   El parpadeo dura 0,25 s y se repite cada 5 s (el primero, 1,25 s después de abrir).
+   Para cambiar cada cuánto parpadea: cambia los 5s y recalcula los % (0,25 s ÷ ciclo). */
+.lm-animado{transform-origin:50% 50%;animation:lm-pop .55s ease-out .15s both}
+.lm-animado .lm-iris{transform-box:view-box;transform-origin:540px 584px;animation:lm-parpadeo 5s linear 1.25s infinite both}
+.lm-animado .lm-ceja{animation:lm-ceja 5s linear 1.25s infinite both}
+@keyframes lm-pop{
+  0%{transform:scale(.5);opacity:0}
+  22%{opacity:1}
+  65%{transform:scale(1.06)}
+  100%{transform:scale(1);opacity:1}
+}
+@keyframes lm-parpadeo{
+  0%{transform:scaleY(1);animation-timing-function:cubic-bezier(.55,0,1,.45)}
+  1.8%{transform:scaleY(.06)}
+  2.4%{transform:scaleY(.06);animation-timing-function:cubic-bezier(0,.55,.45,1)}
+  5%,100%{transform:scaleY(1)}
+}
+@keyframes lm-ceja{
+  0%{transform:translateY(0);animation-timing-function:cubic-bezier(.55,0,1,.45)}
+  1.8%{transform:translateY(31px)}
+  2.4%{transform:translateY(31px);animation-timing-function:cubic-bezier(0,.55,.45,1)}
+  5%,100%{transform:translateY(0)}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .cu-bien,.cu-porque{opacity:1}
