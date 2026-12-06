@@ -326,7 +326,8 @@ a{color:inherit}
 .footer-contacto a{display:flex;align-items:center;gap:10px}
 .footer-contacto svg{width:24px;height:24px;flex:none;color:var(--amarillo)}
 .footer-contacto span{display:flex;flex-direction:column;line-height:1.2}
-.footer-contacto small{font-weight:600;font-size:13px}
+.footer-contacto small{font-weight:600;font-size:13px;overflow-wrap:anywhere}
+.footer-contacto span{min-width:0}
 .footer-pagos li::before{content:"✓ ";color:var(--amarillo);font-weight:800}
 .footer-nota{font-size:13px;color:#8a91a0}
 @media (max-width:900px){.footer-in{grid-template-columns:1fr 1fr;gap:30px 24px}.footer-marca{grid-column:1/-1}}
