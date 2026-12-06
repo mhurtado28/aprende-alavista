@@ -92,7 +92,7 @@ const ingles = {
     { id: 'curso', titulo: 'Ebook · curso completo', precio: '$10.000', boton: 'Comprar el ebook',
       incluye: ['1 PDF de 155 páginas', '6 módulos, de A0 a C1', 'Ejercicios con respuestas en cada tema', 'Diálogos de la vida real'] },
     { id: 'combo', titulo: 'Ebook + Phrasal verbs', precio: '$18.900', boton: 'Comprar los dos', destacado: 'Los dos ebooks',
-      incluye: ['Todo el ebook (curso completo)', '12 lecciones de phrasal verbs', 'Diccionario de 134 verbos', 'Más ejercicios con respuestas'] },
+      incluye: ['Todo el ebook (curso completo)', '12 lecciones de phrasal verbs', 'Diccionario de 134 verbos', 'Más ejercicios con respuestas', 'En el pago, toca «Añadir a la compra» en Phrasal verbs'] },
   ],
 }
 
