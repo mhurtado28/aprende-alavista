@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import Inicio from './components/Inicio.jsx'
+import BotonWhatsApp from './components/WhatsApp.jsx'
 import Libro from './components/libro/Libro.jsx'
 import { libroPorId } from './data/libros/index.js'
 
@@ -36,6 +37,7 @@ export default function App() {
       <Header actual={libro?.id} />
       <main>{libro ? <Libro key={libro.id} libro={libro} pestana={sub} /> : <Inicio />}</main>
       <Footer />
+      <BotonWhatsApp />
     </>
   )
 }

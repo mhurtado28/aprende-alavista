@@ -2,6 +2,9 @@
 // Fuente: marca.md de Aprende a la vista.
 const INGLES = 'https://pay.hotmart.com/F108733844G?checkoutMode=10'
 
+// WhatsApp Business de Aprende a la vista, con un mensaje listo para preguntar.
+export const WHATSAPP_CONTACTO = `https://wa.me/573124003879?text=${encodeURIComponent('Hola, tengo una pregunta sobre los ebooks de Aprende a la vista')}`
+
 export const VENTA = {
   ingles: {
     curso: INGLES, // Inglés a la vista ($10.000 COP)

@@ -294,6 +294,23 @@ a{color:inherit}
 .footer li a{color:#fff;text-decoration:none;font-weight:700}
 .footer li a:hover{text-decoration:underline}
 .footer small{color:#8a91a0}
+.footer-wa{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--amarillo);font-weight:800;text-decoration:none}
+.footer-wa:hover{text-decoration:underline}
+.footer-wa svg{width:22px;height:22px;flex:none}
+
+/* ---------- botón flotante de WhatsApp (todas las páginas) ---------- */
+.wa-flotante{position:fixed;right:20px;bottom:72px;z-index:50;display:inline-flex;align-items:center;gap:10px;
+  background:#25d366;color:var(--tinta);text-decoration:none;font-family:var(--display);font-weight:700;font-size:18px;line-height:1;
+  border:3px solid var(--tinta);border-radius:999px;padding:10px 20px 10px 12px;box-shadow:4px 4px 0 var(--tinta);
+  transition:transform .12s,box-shadow .12s;animation:wa-entra .4s ease-out 1.6s both}
+.wa-flotante:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta)}
+.wa-flotante svg{width:30px;height:30px;flex:none}
+.wa-flotante b{font-weight:800}
+@keyframes wa-entra{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (max-width:600px){
+  .wa-flotante{right:16px;bottom:64px;padding:12px}
+  .wa-flotante span{display:none}
+}
 .footer .copy{grid-column:1/-1;border-top:1px solid #3a4152;padding-top:18px;font-size:13px}
 
 /* ---------- responsive ---------- */
