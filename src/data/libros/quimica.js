@@ -21,7 +21,7 @@ const quimica = {
     ['Química de la cocina', 'Ejemplos con sal, vinagre, bicarbonato, gaseosa y el gas de la estufa.'],
     ['Paso a paso', 'Balanceo, moles y concentraciones con un método que siempre funciona.'],
   ],
-  ojo: 'Es un libro en PDF. No trae videos, laboratorios ni clases con profesor.',
+  ojo: 'Es un ebook en PDF. No trae videos, laboratorios ni clases con profesor.',
   ruta: { titulo: 'Seis módulos, del átomo a las reacciones que pasan en tu cocina.', etiqueta: 'Tu ruta por la química', pie: 'Si esta línea ya te parece fácil, estás listo para la universidad.' },
 
   correcciones: [
@@ -84,7 +84,7 @@ const quimica = {
   ],
 
   planes: [
-    { id: 'curso', titulo: 'Química a la vista', precio: '$10.000', boton: 'Comprar el libro', destacado: 'Libro completo',
+    { id: 'curso', titulo: 'Química a la vista', precio: '$10.000', boton: 'Comprar el ebook', destacado: 'Ebook completo',
       incluye: ['1 PDF de 140 páginas', '6 módulos, del átomo a las reacciones', 'Ejercicios con respuestas en cada tema', 'La tabla periódica dibujada'] },
   ],
 }

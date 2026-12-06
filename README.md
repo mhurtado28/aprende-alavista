@@ -1,6 +1,6 @@
-# Aprende a la vista
+﻿# Aprende a la vista
 
-Sitio web de Aprende a la vista: libros en PDF que explican cada tema con un dibujo.
+Sitio web de Aprende a la vista: ebooks en PDF que explican cada tema con un dibujo.
 Hoy están Inglés a la vista y Francés a la vista; Física, Química y Medicina salen como "Muy pronto".
 
 Hecho con React y Vite.

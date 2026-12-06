@@ -20,7 +20,7 @@ const frances = {
     ['Francés de la vida real', 'Ejemplos y diálogos en el supermercado, de viaje, en la panadería o en el trabajo.'],
     ['Con regalo', 'Trae Conjugación a la vista: 90 verbos conjugados en 6 tiempos, para consultar cuando dudes.'],
   ],
-  ojo: 'Es un libro en PDF. No incluye audios, clases ni certificado.',
+  ojo: 'Es un ebook en PDF. No incluye audios, clases ni certificado.',
   ruta: { titulo: 'Seis módulos, de las primeras palabras al francés que suena natural.', etiqueta: 'Tu ruta de A0 a C1', pie: 'Si lees esta última línea sin esfuerzo, ya llegaste a C1.' },
 
   correcciones: [
@@ -104,14 +104,14 @@ const frances = {
 
   extra: {
     id: 'regalo', pestana: 'El regalo', color: '#3a9a5b', titulo: 'Conjugación a la vista', etiqueta: 'Gratis',
-    lead: 'Viene de regalo con el curso: un libro aparte para consultar cómo se conjuga un verbo cuando dudes.',
+    lead: 'Viene de regalo con el ebook: otro ebook aparte para consultar cómo se conjuga un verbo cuando dudes.',
     puntos: [['90', 'verbos conjugados, los que más vas a usar'], ['6', 'tiempos verbales para cada verbo']],
     boton: 'Ver el precio',
     tarjeta: { pregunta: '¿Cómo se conjuga…?', frente: ['ê', 'tre'], atras: 'être, en presente', respuesta: ['je suis', 'tu es', 'il est', 'nous sommes', 'vous êtes', 'ils sont'] },
   },
 
   planes: [
-    { id: 'curso', titulo: 'Curso completo + regalo', precio: '$10.000', boton: 'Comprar el curso', destacado: 'Regalo incluido',
+    { id: 'curso', titulo: 'Ebook · curso completo + regalo', precio: '$10.000', boton: 'Comprar el ebook', destacado: 'Regalo incluido',
       incluye: ['1 PDF de 155 páginas', '6 módulos, de A0 a C1', 'Ejemplos de la vida real', 'Ejercicios con respuestas en cada tema', 'Diálogos de la vida real', 'De regalo: Conjugación a la vista, 90 verbos en 6 tiempos'] },
   ],
 }

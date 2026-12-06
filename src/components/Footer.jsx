@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="wrap footer-in">
         <div>
           <Logo />
-          <p>Libros en PDF que explican cada tema con un dibujo.</p>
+          <p>Ebooks en PDF que explican cada tema con un dibujo.</p>
         </div>
         <ul>
           {LIBROS.map((l) => <li key={l.id}><a href={`#/${l.id}`}>{l.t1} {l.t2}</a>{l.provisional && <small> · muy pronto</small>}</li>)}

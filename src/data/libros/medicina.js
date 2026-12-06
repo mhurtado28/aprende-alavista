@@ -22,7 +22,7 @@ const medicina = {
     ['De la teoría a la consulta', 'Cada tema cierra con un caso: lo que dice el paciente y lo que responde el médico.'],
     ['Para repasar rápido', 'Ideal antes de un parcial: la idea, el dibujo, los errores típicos y 10 preguntas.'],
   ],
-  ojo: 'Es un libro de estudio en PDF. No reemplaza la consulta médica ni la formación clínica supervisada.',
+  ojo: 'Es un ebook de estudio en PDF. No reemplaza la consulta médica ni la formación clínica supervisada.',
   ruta: { titulo: 'Seis módulos, de la célula a la consulta.', etiqueta: 'Tu ruta por el cuerpo humano', pie: 'Si esta línea ya te parece fácil, estás listo para las rotaciones.' },
 
   correcciones: [
@@ -90,7 +90,7 @@ const medicina = {
   ],
 
   planes: [
-    { id: 'curso', titulo: 'Medicina a la vista', precio: '$10.000', boton: 'Comprar el libro', destacado: 'Libro completo',
+    { id: 'curso', titulo: 'Medicina a la vista', precio: '$10.000', boton: 'Comprar el ebook', destacado: 'Ebook completo',
       incluye: ['1 PDF de 140 páginas', '6 módulos, de la célula a la consulta', 'Preguntas con respuestas en cada tema', 'Un caso clínico en cada tema'] },
   ],
 }

@@ -10,7 +10,7 @@ export default function Inicio() {
           <div className="cartilla-hero">
             <div className="ch-row ch-1">Aprende</div>
             <div className="ch-row ch-2">a la vista</div>
-            <nav className="ch-row ch-3" aria-label="Libros">
+            <nav className="ch-row ch-3" aria-label="Ebooks">
               {LIBROS.map((l) => (
                 <a key={l.id} href={`#/${l.id}`} style={{ '--c': l.hero }} className={l.provisional ? 'pronto' : ''}>
                   {l.nombre}{l.provisional && <small>Muy pronto</small>}
@@ -18,7 +18,7 @@ export default function Inicio() {
               ))}
             </nav>
           </div>
-          <p className="home-lema">Libros en PDF que explican cada tema con un dibujo, para entenderlo de un vistazo y practicarlo enseguida.</p>
+          <p className="home-lema">Ebooks en PDF que funcionan como un curso completo: cada tema con un dibujo, para entenderlo de un vistazo y practicarlo enseguida.</p>
         </div>
       </section>
 

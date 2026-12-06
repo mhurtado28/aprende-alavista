@@ -34,11 +34,11 @@ export default function Libro({ libro, pestana }) {
             {libro.provisional ? (
               <div className="buyrow">
                 <span className="sello-pronto">Muy pronto</span>
-                <div><small>Estamos terminando este libro. Mientras tanto, mira cómo va a ser.</small></div>
+                <div><small>Estamos terminando este ebook. Mientras tanto, mira cómo va a ser.</small></div>
               </div>
             ) : (
               <div className="buyrow">
-                <a className="btn" href={`#/${libro.id}/precio`}>Quiero el libro</a>
+                <a className="btn" href={`#/${libro.id}/precio`}>Quiero el ebook</a>
                 <div><b>{libro.precio} COP</b><small>Pago único, sin suscripciones ni apps</small></div>
               </div>
             )}

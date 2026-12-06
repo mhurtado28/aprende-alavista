@@ -11,7 +11,7 @@ const ingles = {
   hondo: '#1a5f99',
   autor: 'John Mario Avendaño Robles',
   saludo: ['Hello!', '¡Hola!'],
-  pitch: 'Un curso de gramática en PDF escrito para hispanohablantes. Cada regla con un dibujo, ejemplos de la vida real y ejercicios con respuestas. De cero (A0) a avanzado (C1).',
+  pitch: 'Un ebook en PDF que funciona como un curso completo de gramática, escrito para hispanohablantes. Cada regla con un dibujo, ejemplos de la vida real y ejercicios con respuestas. De cero (A0) a avanzado (C1).',
   precio: '$10.000',
   paginas: 155,
   alcance: 'de cero (A0) a avanzado (C1)',
@@ -20,7 +20,7 @@ const ingles = {
     ['Inglés de la vida real', 'Ejemplos y diálogos del trabajo, los viajes, el médico o las compras.'],
     ['Donde quieras', 'Lo lees en el celular, la tablet o el computador, y también lo puedes imprimir.'],
   ],
-  ojo: 'Es un libro en PDF. No trae audios, videos ni clases con profesor, y no reemplaza la práctica de conversación.',
+  ojo: 'Es un ebook en PDF. No trae audios, videos ni clases con profesor, y no reemplaza la práctica de conversación.',
   ruta: { titulo: 'Seis módulos, de leer letras grandes a leer la letra pequeña.', etiqueta: 'Tu ruta de A0 a C1', pie: 'Si lees esta última línea sin esfuerzo, ya llegaste a C1.' },
 
   correcciones: [
@@ -81,7 +81,7 @@ const ingles = {
 
   extra: {
     id: 'phrasal-verbs', pestana: 'Phrasal verbs', titulo: 'Phrasal verbs a la vista', etiqueta: '+$8.900',
-    lead: 'Un PDF aparte de 71 páginas que puedes sumar al comprar el curso.',
+    lead: 'Un PDF aparte de 71 páginas que puedes sumar al comprar el ebook.',
     chips: ['UP', 'DOWN', 'OUT', 'IN', 'ON', 'OFF', 'OVER', 'AWAY'],
     puntos: [['12', 'lecciones dibujadas, por partícula y por situación: trabajo, relaciones, viajes'], ['134', 'phrasal verbs más en un diccionario de la A a la Z, una tarjeta por verbo'], ['230', 'phrasal verbs en total, más o menos']],
     boton: 'Ver el precio de los dos',
@@ -89,10 +89,10 @@ const ingles = {
   },
 
   planes: [
-    { id: 'curso', titulo: 'Curso completo', precio: '$10.000', boton: 'Comprar el curso',
+    { id: 'curso', titulo: 'Ebook · curso completo', precio: '$10.000', boton: 'Comprar el ebook',
       incluye: ['1 PDF de 155 páginas', '6 módulos, de A0 a C1', 'Ejercicios con respuestas en cada tema', 'Diálogos de la vida real'] },
-    { id: 'combo', titulo: 'Curso + Phrasal verbs', precio: '$18.900', boton: 'Comprar los dos', destacado: 'Los dos libros',
-      incluye: ['Todo el curso completo', '12 lecciones de phrasal verbs', 'Diccionario de 134 verbos', 'Más ejercicios con respuestas'] },
+    { id: 'combo', titulo: 'Ebook + Phrasal verbs', precio: '$18.900', boton: 'Comprar los dos', destacado: 'Los dos ebooks',
+      incluye: ['Todo el ebook (curso completo)', '12 lecciones de phrasal verbs', 'Diccionario de 134 verbos', 'Más ejercicios con respuestas'] },
   ],
 }
 

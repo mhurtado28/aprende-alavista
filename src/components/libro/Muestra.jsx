@@ -50,7 +50,7 @@ export default function Muestra({ libro }) {
     <>
       <div className="sec-head">
         <h2>Así es un tema por dentro.</h2>
-        <p>Estas son las dos páginas {libro.muestras.length > 1 ? 'de un par de temas' : 'de un tema'} del libro: a la izquierda lo miras, a la derecha lo practicas.</p>
+        <p>Estas son las dos páginas {libro.muestras.length > 1 ? 'de un par de temas' : 'de un tema'} del ebook: a la izquierda lo miras, a la derecha lo practicas.</p>
       </div>
 
       {libro.muestras.length > 1 && (

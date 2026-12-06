@@ -21,7 +21,7 @@ const fisica = {
     ['Números de verdad', 'Problemas con carros, ascensores, piscinas y celulares, no con bloques abstractos.'],
     ['Para el examen', 'Cada tema cierra con ejercicios y sus respuestas, al estilo de las pruebas de ingreso.'],
   ],
-  ojo: 'Es un libro en PDF. No trae videos ni clases con profesor.',
+  ojo: 'Es un ebook en PDF. No trae videos ni clases con profesor.',
   ruta: { titulo: 'Seis módulos, de medir el mundo a entender la electricidad.', etiqueta: 'Tu ruta por la física', pie: 'Si esta línea ya te parece fácil, estás listo para la universidad.' },
 
   correcciones: [
@@ -85,7 +85,7 @@ const fisica = {
   ],
 
   planes: [
-    { id: 'curso', titulo: 'Física a la vista', precio: '$10.000', boton: 'Comprar el libro', destacado: 'Libro completo',
+    { id: 'curso', titulo: 'Física a la vista', precio: '$10.000', boton: 'Comprar el ebook', destacado: 'Ebook completo',
       incluye: ['1 PDF de 140 páginas', '6 módulos, del colegio al preuniversitario', 'Ejercicios con respuestas en cada tema', 'Cada ley explicada con un dibujo'] },
   ],
 }
