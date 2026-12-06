@@ -6,6 +6,7 @@ import Modulos from './Modulos.jsx'
 import Muestra from './Muestra.jsx'
 import Extra from './Extra.jsx'
 import Precios from './Precios.jsx'
+import { VENTA } from '../../data/ventas.js'
 
 // La página de un libro: portada arriba y todas las secciones una debajo de otra.
 // Las rutas #/ingles/temario, #/ingles/precio… bajan hasta la sección.
@@ -38,7 +39,7 @@ export default function Libro({ libro, pestana }) {
               </div>
             ) : (
               <div className="buyrow">
-                <a className="btn" href={`#/${libro.id}/precio`}>Quiero el ebook</a>
+                <a className="btn" href={VENTA[libro.id]?.curso || `#/${libro.id}/precio`}>Quiero el ebook</a>
                 <div><b>{libro.precio} COP</b><small>Pago único, sin suscripciones ni apps</small></div>
               </div>
             )}
