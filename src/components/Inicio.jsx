@@ -29,7 +29,7 @@ export default function Inicio() {
         <div className="wrap">
           <div className="bib-head">
             <h2>La biblioteca</h2>
-            <p>Inglés y francés ya están disponibles; física, química y medicina llegan muy pronto. Todos con el mismo método: cada tema en dos páginas, una para mirar la regla dibujada y otra para practicarla con errores típicos, un diálogo y ejercicios con respuestas. Elige uno para ver sus módulos y una muestra.</p>
+            <p>Inglés, francés y física ya están disponibles; química y medicina llegan muy pronto. Todos con el mismo método: cada tema explicado con dibujos, ejemplos de la vida real, errores típicos y ejercicios con sus respuestas. Elige uno para ver sus módulos y una muestra.</p>
           </div>
           <Estante />
         </div>

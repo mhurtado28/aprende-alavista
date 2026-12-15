@@ -13,7 +13,7 @@ export const VENTA = {
     combo: INGLES,
   },
   frances: { curso: 'https://pay.hotmart.com/C108801995Y' }, // Francés a la vista + regalo ($10.000 COP)
-  fisica: { curso: '' }, // Aún no está a la venta
+  fisica: { curso: 'https://pay.hotmart.com/P108987673V' }, // Física a la vista ($10.000 COP)
   quimica: { curso: '' },
   medicina: { curso: '' },
 }

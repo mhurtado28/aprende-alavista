@@ -416,3 +416,11 @@ a{color:inherit}
   .cu-bien,.cu-porque{opacity:1}
   .cu-mal path{stroke-dashoffset:0}
 }
+
+/* Física: lista compacta en la portada 3D y bloque "Paso a paso" de la muestra */
+.book-front ol.muchos{font-size:10.5px}.book-front ol.muchos li{padding:2px 0;gap:6px}
+.paso-prob{font-size:16px;line-height:1.4;font-weight:700;margin:0 0 8px}
+.paso-pasos{display:grid;gap:6px;margin:0}.paso-pasos div{display:grid;grid-template-columns:110px 1fr;gap:10px;background:#eef0fb;border-radius:10px;padding:8px 12px}
+.paso-pasos dt{font-weight:800;color:var(--hondo)}.paso-pasos dd{margin:0;font-size:15px;line-height:1.35}
+@media (max-width:760px){.book-front ol.muchos li:nth-child(n+6){display:none}.book-front ol.muchos:after{content:"y 5 módulos más";display:block;font-size:10px;opacity:.8;padding-top:2px}}
+.book-front .bb{flex-wrap:wrap}.book-front .bb span{white-space:nowrap}

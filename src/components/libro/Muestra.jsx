@@ -50,7 +50,7 @@ export default function Muestra({ libro }) {
     <>
       <div className="sec-head">
         <h2>Así es un tema por dentro.</h2>
-        <p>Estas son las dos páginas {libro.muestras.length > 1 ? 'de un par de temas' : 'de un tema'} del ebook: a la izquierda lo miras, a la derecha lo practicas.</p>
+        <p>{libro.muestraTexto ?? `Estas son las dos páginas ${libro.muestras.length > 1 ? 'de un par de temas' : 'de un tema'} del ebook: a la izquierda lo miras, a la derecha lo practicas.`}</p>
       </div>
 
       {libro.muestras.length > 1 && (
@@ -65,7 +65,7 @@ export default function Muestra({ libro }) {
 
       <div className="spread" key={m.tema}>
         <article className="pg l" style={{ '--c': m.color }}>
-          <span className="tab">Míralo</span>
+          <span className="tab">{m.tabs?.[0] ?? 'Míralo'}</span>
           <p className="num">Tema {m.tema}</p>
           <h3>{m.titulo}</h3>
           <p className="idea">{m.idea}</p>
@@ -78,7 +78,7 @@ export default function Muestra({ libro }) {
         </article>
 
         <article className="pg r" style={{ '--c': '#ff5a4e' }}>
-          <span className="tab">Practícalo</span>
+          <span className="tab">{m.tabs?.[1] ?? 'Practícalo'}</span>
           <p className="truco">{m.truco}</p>
 
           <h4>Errores típicos</h4>
@@ -88,12 +88,24 @@ export default function Muestra({ libro }) {
             ))}
           </ul>
 
-          <h4>Diálogo: {m.dialogo.titulo}</h4>
-          <div className="dialogo">
-            {m.dialogo.lineas.map(([a, b], j) => (
-              <p key={a} className={j % 2 ? 'b' : 'a'}>{a}{b && <small>{b}</small>}</p>
-            ))}
-          </div>
+          {m.dialogo && (
+            <>
+              <h4>Diálogo: {m.dialogo.titulo}</h4>
+              <div className="dialogo">
+                {m.dialogo.lineas.map(([a, b], j) => (
+                  <p key={a} className={j % 2 ? 'b' : 'a'}>{a}{b && <small>{b}</small>}</p>
+                ))}
+              </div>
+            </>
+          )}
+
+          {m.paso && (
+            <>
+              <h4>Paso a paso: {m.paso.titulo}</h4>
+              <p className="paso-prob">{m.paso.problema}</p>
+              <dl className="paso-pasos">{m.paso.pasos.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+            </>
+          )}
 
           {m.ejercicios && (
             <>

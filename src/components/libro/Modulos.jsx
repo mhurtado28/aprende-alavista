@@ -24,7 +24,7 @@ export default function Modulos({ libro }) {
         {libro.modulos.map((m, i) => {
           const on = !temario && abierto === i
           return (
-            <div key={m.nombre} className={`fila ${on ? 'open' : ''}`} style={{ '--c': m.color, '--s': i }}>
+            <div key={m.nombre} className={`fila ${on ? 'open' : ''}`} style={{ '--c': m.color, '--s': libro.modulos.length > 6 ? +(i * 5 / (libro.modulos.length - 1)).toFixed(2) : i }}>
               <button aria-expanded={temario ? undefined : on} onClick={() => (temario ? irA(i) : setAbierto(on ? -1 : i))}>
                 <span className="lv">{m.nivel}</span>
                 <span className="name">{m.nombre}</span>

@@ -2,15 +2,29 @@
 export default function ElLibro({ libro }) {
   return (
     <>
-      <p className="cifras">
-        Un solo PDF de <strong>{libro.paginas} páginas</strong>, {libro.alcance}, con <strong>ejemplos</strong>, <strong>diálogos</strong> y <strong>ejercicios</strong> con sus respuestas.
-      </p>
+      {libro.cifras
+        ? <p className="cifras" dangerouslySetInnerHTML={{ __html: libro.cifras }} />
+        : (
+          <p className="cifras">
+            Un solo PDF de <strong>{libro.paginas} páginas</strong>, {libro.alcance}, con <strong>ejemplos</strong>, <strong>diálogos</strong> y <strong>ejercicios</strong> con sus respuestas.
+          </p>
+        )}
       <div className="tres">
         {libro.tres.map(([t, p]) => <div key={t}><h3>{t}</h3><p>{p}</p></div>)}
       </div>
 
       <div className="anatomia">
-        <h2>Cada tema ocupa dos páginas</h2>
+        <h2>{libro.anatomia?.titulo ?? 'Cada tema ocupa dos páginas'}</h2>
+        {libro.anatomia ? (
+          <div className="ana-pgs">
+            {libro.anatomia.paginas.map((p) => (
+              <div key={p.tab} className="ana-pg" style={{ '--c': p.color }}>
+                <span className="tab">{p.tab}</span>
+                <ol>{p.items.map(([b, t]) => <li key={b}><b>{b}</b> {t}</li>)}</ol>
+              </div>
+            ))}
+          </div>
+        ) : (
         <div className="ana-pgs">
           <div className="ana-pg" style={{ '--c': '#2f8fd0' }}>
             <span className="tab">Míralo</span>
@@ -30,8 +44,9 @@ export default function ElLibro({ libro }) {
             </ol>
           </div>
         </div>
+        )}
         {!libro.provisional && (
-          <p className="ritmo"><b>Sin agotarte:</b> un tema al día, en unos 15 a 20 minutos. Avanzas poco a poco y siempre sabes qué sigue.</p>
+          <p className="ritmo" dangerouslySetInnerHTML={{ __html: libro.ritmo ?? '<b>Sin agotarte:</b> un tema al día, en unos 15 a 20 minutos. Avanzas poco a poco y siempre sabes qué sigue.' }} />
         )}
         <a className="btn" href={`#/${libro.id}/muestra`}>Ver una muestra</a>
       </div>

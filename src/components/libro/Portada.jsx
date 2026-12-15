@@ -11,9 +11,9 @@ export default function Portada({ libro }) {
           <div className="t1">{libro.t1}</div>
           <div className="t2">{libro.t2}</div>
           <div className="bb"><span>{libro.saludo[0]}</span><i>→</i><span className="y">{libro.saludo[1]}</span></div>
-          <ol>
+          <ol className={libro.modulos.length > 6 ? 'muchos' : ''}>
             {libro.modulos.map((m, i) => (
-              <li key={m.nombre}><i style={{ background: CLAROS[i] }} />{m.nombre}</li>
+              <li key={m.nombre}><i style={{ background: CLAROS[i % CLAROS.length] }} />{m.nombre}</li>
             ))}
           </ol>
           <div className="au">{libro.autor}</div>
