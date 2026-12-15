@@ -19,12 +19,12 @@ const fisica = {
   tres: [
     ['Primero la idea', 'Antes de la fórmula entiendes qué pasa: por qué cae, por qué frena, por qué flota.'],
     ['Números de verdad', 'Problemas con autos, ascensores, piscinas y celulares, no con bloques abstractos.'],
-    ['De lo básico al cálculo', 'Cada módulo empieza con lo del Saber 11 y llega a Física I, II y III. Las derivadas e integrales se explican justo antes de usarlas.'],
+    ['De lo básico al cálculo', 'Los módulos van de lo del Saber 11 a Física I, II y III. Las derivadas e integrales se explican justo antes de usarlas.'],
   ],
   anatomia: {
     titulo: 'Cada tema, explicado a fondo',
     paginas: [
-      { tab: 'Entiéndelo', color: '#4a55b8', items: [['El contexto', 'y lo que necesitas saber antes'], ['Secciones numeradas', 'con dibujos y fórmulas en recuadros'], ['¿Sabías que…?', 'historia y curiosidades de la física']] },
+      { tab: 'Míralo', color: '#4a55b8', items: [['El contexto', 'y lo que necesitas saber antes'], ['Secciones numeradas', 'con dibujos y fórmulas en recuadros'], ['¿Sabías que…?', 'historia y curiosidades de la física']] },
       { tab: 'Practícalo', color: '#ff5a4e', items: [['Ejemplos resueltos', 'en tres pasos: Piénsalo, Resuélvelo y Compruébalo'], ['Errores típicos', 'y el truco para no caer en ellos'], ['Al final del módulo:', 'problemas fáciles, medios y difíciles con sus soluciones']] },
     ],
   },
@@ -55,7 +55,7 @@ const fisica = {
 
   muestras: [
     {
-      tema: 25, titulo: 'Segunda ley de Newton', color: '#1f9e9a', tabs: ['Entiéndelo', 'Practícalo'],
+      tema: 25, titulo: 'Segunda ley de Newton', color: '#1f9e9a', tabs: ['Míralo', 'Practícalo'],
       idea: 'La aceleración de un objeto es proporcional a la fuerza neta que actúa sobre él e inversamente proporcional a su masa.',
       dibujo: { tipo: 'formula', formula: 'ΣF = m · a',
         partes: [['ΣF', 'fuerza neta: la suma de todas las fuerzas, en newtons (N)'], ['m', 'masa, en kilogramos (kg)'], ['a', 'aceleración, en m/s²']] },
