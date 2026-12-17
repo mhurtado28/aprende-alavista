@@ -7,6 +7,7 @@ export const CONTACTO = {
   whatsapp: { texto: '+57 312 400 3879', url: WHATSAPP_CONTACTO },
   instagram: { texto: '@aprendealavista', url: 'https://www.instagram.com/aprendealavista/' },
   facebook: { texto: 'Aprende a la vista', url: 'https://www.facebook.com/profile.php?id=61596874000117' },
+  tiktok: { texto: '@aprende.alavista', url: 'https://www.tiktok.com/@aprende.alavista' }, // creado el 2026-12-17
   correo: 'aprendealavista@gmail.com', // confirmado por John el 2026-12-06
 }
 
